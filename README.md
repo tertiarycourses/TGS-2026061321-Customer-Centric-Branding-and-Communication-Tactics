@@ -17,6 +17,14 @@
 > **Course Code:** `TGS-2026061321` · by Tertiary Infotech Academy Pte Ltd (UEN 201200696W)
 > **TSC Reference:** Brand Management (ICT-SNM-3002-1.1), Level 3
 
+| Course detail | Information |
+|---|---|
+| Course code | `TGS-2026061321` |
+| Programme | WSQ |
+| Duration | 2 days · 16 hours (incl. 2-hour assessment) |
+| Registration | [View course details and register](https://www.tertiarycourses.com.sg/wsq-customer-centric-branding-and-communication-tactics.html) |
+| Funding | Up to 70% course-fee funding for eligible Singapore Citizens and PRs (50% baseline; 70% for SME-sponsored learners and Singapore Citizens aged 40+), as shown on the official course page. Eligibility and terms apply. |
+
 ---
 
 ## Course Structure
@@ -59,7 +67,7 @@ TGS-2026061321-Customer-Centric-Branding-and-Communication-Tactics/
 │   └── CS Assessment - ... - v2.docx / Answer to CS Assessment ...
 │
 └── courseware/                                     # Slide deck, Lesson Plan, Learner Guide
-    ├── Customer-Centric Branding and Communication Tactics-v8.pptx   # 2-day slide deck (+ PDF)
+    ├── Customer-Centric Branding and Communication Tactics-v9.pptx   # 2-day slide deck (+ PDF)
     ├── LP-Customer-Centric Branding and Communication Tactics.docx   # Lesson Plan (+ PDF)
     ├── LG-Customer-Centric Branding and Communication Tactics.docx   # Learner Guide (+ PDF)
     ├── assets/                                      # Logos + imported brand-trust visuals used by the deck
